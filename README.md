@@ -1,0 +1,1 @@
+Loan App Full Source (React + Capacitor) - Demo\nSee README inside for build steps.\nDemo credentials: admin/admin123\n

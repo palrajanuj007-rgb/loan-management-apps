@@ -1,0 +1,6 @@
+{
+  "appId": "com.loan.app.full",
+  "appName": "LoanManagerFullDemo",
+  "webDir": "build",
+  "bundledWebRuntime": false
+}
